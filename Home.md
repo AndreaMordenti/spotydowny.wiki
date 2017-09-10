@@ -1,7 +1,7 @@
 Welcome to the spotydowny wiki!
 
 ## Installation Guide
-* git clone https://github.com/ritiek/spotify-downloader 
+* git clone https://github.com/AndreaMordenti/spotydowny.git 
 * cd spotify-downloader 
 * pip install -U -r requirements.txt 
 
